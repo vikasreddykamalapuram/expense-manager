@@ -2,163 +2,163 @@
   "data": {
     "ACC": {
       "symbol": "ACC",
-      "price": 1207,
+      "price": 1205.8,
       "previousClose": 1216.5,
-      "open": 1207,
+      "open": 1205.8,
       "dayHigh": 1223,
       "dayLow": 1201.1,
-      "change": -9.5,
-      "changePercent": -0.78
+      "change": -10.7,
+      "changePercent": -0.88
     },
     "ADANIENT": {
       "symbol": "ADANIENT",
-      "price": 2598.6,
+      "price": 2601,
       "previousClose": 2610,
-      "open": 2598.6,
+      "open": 2601,
       "dayHigh": 2625.1,
       "dayLow": 2570,
-      "change": -11.4,
-      "changePercent": -0.44
+      "change": -9,
+      "changePercent": -0.34
     },
     "ADANIGREEN": {
       "symbol": "ADANIGREEN",
-      "price": 1224.4,
+      "price": 1224.5,
       "previousClose": 1220,
-      "open": 1224.4,
+      "open": 1224.5,
       "dayHigh": 1231.1,
       "dayLow": 1212.1,
-      "change": 4.4,
-      "changePercent": 0.36
+      "change": 4.5,
+      "changePercent": 0.37
     },
     "ADANIPORTS": {
       "symbol": "ADANIPORTS",
-      "price": 1914,
+      "price": 1921.9,
       "previousClose": 1904,
-      "open": 1914,
-      "dayHigh": 1921,
+      "open": 1921.9,
+      "dayHigh": 1921.9,
       "dayLow": 1902.1,
-      "change": 10,
-      "changePercent": 0.53
+      "change": 17.9,
+      "changePercent": 0.94
     },
     "ADANIPOWER": {
       "symbol": "ADANIPOWER",
-      "price": 196.22,
+      "price": 200,
       "previousClose": 198.47,
-      "open": 196.22,
-      "dayHigh": 199.01,
+      "open": 200,
+      "dayHigh": 200,
       "dayLow": 194,
-      "change": -2.25,
-      "changePercent": -1.13
+      "change": 1.53,
+      "changePercent": 0.77
     },
     "ALKEM": {
       "symbol": "ALKEM",
-      "price": 5147,
+      "price": 5172,
       "previousClose": 5131.5,
-      "open": 5147,
+      "open": 5172,
       "dayHigh": 5177,
       "dayLow": 5111,
-      "change": 15.5,
-      "changePercent": 0.3
+      "change": 40.5,
+      "changePercent": 0.79
     },
     "AMBUJACEM": {
       "symbol": "AMBUJACEM",
-      "price": 372.5,
+      "price": 374.85,
       "previousClose": 378.9,
-      "open": 372.5,
+      "open": 374.85,
       "dayHigh": 380.95,
       "dayLow": 369,
-      "change": -6.4,
-      "changePercent": -1.69
+      "change": -4.05,
+      "changePercent": -1.07
     },
     "APOLLOHOSP": {
       "symbol": "APOLLOHOSP",
-      "price": 9261.5,
+      "price": 9384,
       "previousClose": 9108,
-      "open": 9261.5,
-      "dayHigh": 9270,
+      "open": 9384,
+      "dayHigh": 9384,
       "dayLow": 9097,
-      "change": 153.5,
-      "changePercent": 1.69
+      "change": 276,
+      "changePercent": 3.03
     },
     "ASIANPAINT": {
       "symbol": "ASIANPAINT",
-      "price": 2580.2,
+      "price": 2586.8,
       "previousClose": 2573.8,
-      "open": 2580.2,
-      "dayHigh": 2584.5,
+      "open": 2586.8,
+      "dayHigh": 2586.8,
       "dayLow": 2559,
-      "change": 6.4,
-      "changePercent": 0.25
+      "change": 13,
+      "changePercent": 0.51
     },
     "ATGL": {
       "symbol": "ATGL",
-      "price": 547.75,
+      "price": 547.95,
       "previousClose": 546.2,
-      "open": 547.75,
-      "dayHigh": 549.15,
+      "open": 547.95,
+      "dayHigh": 550,
       "dayLow": 544.5,
-      "change": 1.55,
-      "changePercent": 0.28
+      "change": 1.75,
+      "changePercent": 0.32
     },
     "AUROPHARMA": {
       "symbol": "AUROPHARMA",
-      "price": 1854.6,
+      "price": 1878.4,
       "previousClose": 1830,
-      "open": 1854.6,
-      "dayHigh": 1857.9,
+      "open": 1878.4,
+      "dayHigh": 1880,
       "dayLow": 1825,
-      "change": 24.6,
-      "changePercent": 1.34
+      "change": 48.4,
+      "changePercent": 2.64
     },
     "AXISBANK": {
       "symbol": "AXISBANK",
-      "price": 1414.9,
+      "price": 1407.5,
       "previousClose": 1408.8,
-      "open": 1414.9,
+      "open": 1407.5,
       "dayHigh": 1419.3,
-      "dayLow": 1404.3,
-      "change": 6.1,
-      "changePercent": 0.43
+      "dayLow": 1403.9,
+      "change": -1.3,
+      "changePercent": -0.09
     },
     "BAJAJ-AUTO": {
       "symbol": "BAJAJ-AUTO",
-      "price": 10164,
+      "price": 10170,
       "previousClose": 10293,
-      "open": 10164,
+      "open": 10170,
       "dayHigh": 10345,
       "dayLow": 10119,
-      "change": -129,
-      "changePercent": -1.25
+      "change": -123,
+      "changePercent": -1.19
     },
     "BAJAJHLDNG": {
       "symbol": "BAJAJHLDNG",
-      "price": 12024,
+      "price": 12056,
       "previousClose": 12304,
-      "open": 12024,
+      "open": 12056,
       "dayHigh": 12447,
-      "dayLow": 11961,
-      "change": -280,
-      "changePercent": -2.28
+      "dayLow": 11955,
+      "change": -248,
+      "changePercent": -2.02
     },
     "BAJFINANCE": {
       "symbol": "BAJFINANCE",
-      "price": 1082.3,
+      "price": 1091.1,
       "previousClose": 1084.8,
-      "open": 1082.3,
+      "open": 1091.1,
       "dayHigh": 1098,
       "dayLow": 1077.2,
-      "change": -2.5,
-      "changePercent": -0.23
+      "change": 6.3,
+      "changePercent": 0.58
     },
     "BAJFINSERV": {
       "symbol": "BAJFINSERV",
-      "price": 1806.1,
+      "price": 1818,
       "previousClose": 1813,
-      "open": 1806.1,
+      "open": 1818,
       "dayHigh": 1824.9,
       "dayLow": 1793.2,
-      "change": -6.9,
-      "changePercent": -0.38
+      "change": 5,
+      "changePercent": 0.28
     },
     "BANKBARODA": {
       "symbol": "BANKBARODA",
@@ -172,1127 +172,1127 @@
     },
     "BANKINDIA": {
       "symbol": "BANKINDIA",
-      "price": 161.73,
+      "price": 160.98,
       "previousClose": 164.86,
-      "open": 161.73,
+      "open": 160.98,
       "dayHigh": 165,
       "dayLow": 159.73,
-      "change": -3.13,
-      "changePercent": -1.9
+      "change": -3.88,
+      "changePercent": -2.35
     },
     "BDL": {
       "symbol": "BDL",
-      "price": 1129,
+      "price": 1133,
       "previousClose": 1127,
-      "open": 1129,
+      "open": 1133,
       "dayHigh": 1151.6,
       "dayLow": 1118.1,
-      "change": 2,
-      "changePercent": 0.18
+      "change": 6,
+      "changePercent": 0.53
     },
     "BEL": {
       "symbol": "BEL",
-      "price": 424.05,
+      "price": 424.2,
       "previousClose": 417.5,
-      "open": 424.05,
+      "open": 424.2,
       "dayHigh": 428.8,
       "dayLow": 421.1,
-      "change": 6.55,
-      "changePercent": 1.57
+      "change": 6.7,
+      "changePercent": 1.6
     },
     "BHARATFORG": {
       "symbol": "BHARATFORG",
-      "price": 1818.6,
+      "price": 1830,
       "previousClose": 1792.5,
-      "open": 1818.6,
+      "open": 1830,
       "dayHigh": 1856,
       "dayLow": 1799,
-      "change": 26.1,
-      "changePercent": 1.46
+      "change": 37.5,
+      "changePercent": 2.09
     },
     "BHARTIARTL": {
       "symbol": "BHARTIARTL",
-      "price": 2030.1,
+      "price": 2053.9,
       "previousClose": 2050,
-      "open": 2030.1,
+      "open": 2053.9,
       "dayHigh": 2059.4,
       "dayLow": 2013.8,
-      "change": -19.9,
-      "changePercent": -0.97
+      "change": 3.9,
+      "changePercent": 0.19
     },
     "BHEL": {
       "symbol": "BHEL",
-      "price": 445.55,
+      "price": 445.8,
       "previousClose": 446.5,
-      "open": 445.55,
+      "open": 445.8,
       "dayHigh": 452.4,
       "dayLow": 443.5,
-      "change": -0.95,
-      "changePercent": -0.21
+      "change": -0.7,
+      "changePercent": -0.16
     },
     "BIOCON": {
       "symbol": "BIOCON",
-      "price": 374.85,
+      "price": 378.8,
       "previousClose": 365.25,
-      "open": 374.85,
-      "dayHigh": 375.15,
+      "open": 378.8,
+      "dayHigh": 380.65,
       "dayLow": 365.45,
-      "change": 9.6,
-      "changePercent": 2.63
+      "change": 13.55,
+      "changePercent": 3.71
     },
     "BPCL": {
       "symbol": "BPCL",
-      "price": 289.35,
+      "price": 290.65,
       "previousClose": 290.95,
-      "open": 289.35,
+      "open": 290.65,
       "dayHigh": 294.35,
       "dayLow": 288.05,
-      "change": -1.6,
-      "changePercent": -0.55
+      "change": -0.3,
+      "changePercent": -0.1
     },
     "BRITANNIA": {
       "symbol": "BRITANNIA",
-      "price": 4823.1,
+      "price": 4835.6,
       "previousClose": 4870,
-      "open": 4823.1,
+      "open": 4835.6,
       "dayHigh": 4899.4,
       "dayLow": 4802.5,
-      "change": -46.9,
-      "changePercent": -0.96
+      "change": -34.4,
+      "changePercent": -0.71
     },
     "CANBK": {
       "symbol": "CANBK",
-      "price": 128.3,
+      "price": 128.38,
       "previousClose": 130.85,
-      "open": 128.3,
+      "open": 128.38,
       "dayHigh": 131.2,
-      "dayLow": 127.7,
-      "change": -2.55,
-      "changePercent": -1.95
+      "dayLow": 127.57,
+      "change": -2.47,
+      "changePercent": -1.89
     },
     "CAPACITE": {
       "symbol": "CAPACITE",
-      "price": 172.38,
+      "price": 173.38,
       "previousClose": 176.4,
-      "open": 172.38,
+      "open": 173.38,
       "dayHigh": 177.76,
-      "dayLow": 172.35,
-      "change": -4.02,
-      "changePercent": -2.28
+      "dayLow": 171.52,
+      "change": -3.02,
+      "changePercent": -1.71
     },
     "CDSL": {
       "symbol": "CDSL",
-      "price": 1423.8,
+      "price": 1430.3,
       "previousClose": 1425,
-      "open": 1423.8,
+      "open": 1430.3,
       "dayHigh": 1439,
       "dayLow": 1415,
-      "change": -1.2,
-      "changePercent": -0.08
+      "change": 5.3,
+      "changePercent": 0.37
     },
     "CHOLAFIN": {
       "symbol": "CHOLAFIN",
-      "price": 1759.2,
+      "price": 1775,
       "previousClose": 1778,
-      "open": 1759.2,
+      "open": 1775,
       "dayHigh": 1787.7,
       "dayLow": 1752,
-      "change": -18.8,
-      "changePercent": -1.06
+      "change": -3,
+      "changePercent": -0.17
     },
     "CIPLA": {
       "symbol": "CIPLA",
-      "price": 1443.4,
+      "price": 1464,
       "previousClose": 1433.2,
-      "open": 1443.4,
-      "dayHigh": 1454.3,
+      "open": 1464,
+      "dayHigh": 1471,
       "dayLow": 1429.5,
-      "change": 10.2,
-      "changePercent": 0.71
+      "change": 30.8,
+      "changePercent": 2.15
     },
     "COALINDIA": {
       "symbol": "COALINDIA",
-      "price": 389.7,
+      "price": 390.5,
       "previousClose": 392.1,
-      "open": 389.7,
+      "open": 390.5,
       "dayHigh": 395.5,
       "dayLow": 388.7,
-      "change": -2.4,
-      "changePercent": -0.61
+      "change": -1.6,
+      "changePercent": -0.41
     },
     "COCHINSHIP": {
       "symbol": "COCHINSHIP",
-      "price": 1140.5,
+      "price": 1142,
       "previousClose": 1133,
-      "open": 1140.5,
+      "open": 1142,
       "dayHigh": 1152.8,
       "dayLow": 1131.3,
-      "change": 7.5,
-      "changePercent": 0.66
+      "change": 9,
+      "changePercent": 0.79
     },
     "COFORGE": {
       "symbol": "COFORGE",
-      "price": 2063.8,
+      "price": 2065,
       "previousClose": 2063,
-      "open": 2063.8,
+      "open": 2065,
       "dayHigh": 2096,
-      "dayLow": 2062,
-      "change": 0.8,
-      "changePercent": 0.04
+      "dayLow": 2043.3,
+      "change": 2,
+      "changePercent": 0.1
     },
     "CROMPTON": {
       "symbol": "CROMPTON",
-      "price": 193.96,
+      "price": 193.57,
       "previousClose": 211.8,
-      "open": 193.96,
+      "open": 193.57,
       "dayHigh": 206.66,
       "dayLow": 192.81,
-      "change": -17.84,
-      "changePercent": -8.42
+      "change": -18.23,
+      "changePercent": -8.61
     },
     "CYIENT": {
       "symbol": "CYIENT",
-      "price": 1320.9,
+      "price": 1320.4,
       "previousClose": 1225.8,
-      "open": 1320.9,
+      "open": 1320.4,
       "dayHigh": 1353.2,
       "dayLow": 1256,
-      "change": 95.1,
-      "changePercent": 7.76
+      "change": 94.6,
+      "changePercent": 7.72
     },
     "DBL": {
       "symbol": "DBL",
-      "price": 387.9,
+      "price": 389.2,
       "previousClose": 393,
-      "open": 387.9,
+      "open": 389.2,
       "dayHigh": 394.25,
       "dayLow": 386.1,
-      "change": -5.1,
-      "changePercent": -1.3
+      "change": -3.8,
+      "changePercent": -0.97
     },
     "DIVISLAB": {
       "symbol": "DIVISLAB",
-      "price": 12471,
+      "price": 12681,
       "previousClose": 12450,
-      "open": 12471,
-      "dayHigh": 12559,
+      "open": 12681,
+      "dayHigh": 12681,
       "dayLow": 12382,
-      "change": 21,
-      "changePercent": 0.17
+      "change": 231,
+      "changePercent": 1.86
     },
     "DLF": {
       "symbol": "DLF",
-      "price": 792.95,
+      "price": 801.05,
       "previousClose": 794.9,
-      "open": 792.95,
-      "dayHigh": 798.15,
+      "open": 801.05,
+      "dayHigh": 801.05,
       "dayLow": 788,
-      "change": -1.95,
-      "changePercent": -0.25
+      "change": 6.15,
+      "changePercent": 0.77
     },
     "DMART": {
       "symbol": "DMART",
-      "price": 3547.7,
+      "price": 3573,
       "previousClose": 3555,
-      "open": 3547.7,
+      "open": 3573,
       "dayHigh": 3575,
       "dayLow": 3498,
-      "change": -7.3,
-      "changePercent": -0.21
+      "change": 18,
+      "changePercent": 0.51
     },
     "DRREDDY": {
       "symbol": "DRREDDY",
-      "price": 1392.5,
+      "price": 1405,
       "previousClose": 1365.8,
-      "open": 1392.5,
-      "dayHigh": 1395.8,
+      "open": 1405,
+      "dayHigh": 1405,
       "dayLow": 1369,
-      "change": 26.7,
-      "changePercent": 1.95
+      "change": 39.2,
+      "changePercent": 2.87
     },
     "EICHERMOT": {
       "symbol": "EICHERMOT",
-      "price": 8156.5,
+      "price": 8172,
       "previousClose": 8100,
-      "open": 8156.5,
-      "dayHigh": 8169,
+      "open": 8172,
+      "dayHigh": 8172,
       "dayLow": 8051,
-      "change": 56.5,
-      "changePercent": 0.7
+      "change": 72,
+      "changePercent": 0.89
     },
     "FEDERALBNK": {
       "symbol": "FEDERALBNK",
-      "price": 345.75,
+      "price": 349,
       "previousClose": 357,
-      "open": 345.75,
+      "open": 349,
       "dayHigh": 359.15,
-      "dayLow": 344.9,
-      "change": -11.25,
-      "changePercent": -3.15
+      "dayLow": 342.1,
+      "change": -8,
+      "changePercent": -2.24
     },
     "FINCABLES": {
       "symbol": "FINCABLES",
-      "price": 1212.9,
+      "price": 1208.4,
       "previousClose": 1222,
-      "open": 1212.9,
+      "open": 1208.4,
       "dayHigh": 1268.6,
       "dayLow": 1193.4,
-      "change": -9.1,
-      "changePercent": -0.74
+      "change": -13.6,
+      "changePercent": -1.11
     },
     "FORTIS": {
       "symbol": "FORTIS",
-      "price": 852.85,
+      "price": 872.75,
       "previousClose": 806,
-      "open": 852.85,
-      "dayHigh": 853.5,
+      "open": 872.75,
+      "dayHigh": 880.5,
       "dayLow": 810,
-      "change": 46.85,
-      "changePercent": 5.81
+      "change": 66.75,
+      "changePercent": 8.28
     },
     "GLOBALVECT": {
       "symbol": "GLOBALVECT",
-      "price": 127,
+      "price": 127.99,
       "previousClose": 123.2,
-      "open": 127,
+      "open": 127.99,
       "dayHigh": 130,
       "dayLow": 122,
-      "change": 3.8,
-      "changePercent": 3.08
+      "change": 4.79,
+      "changePercent": 3.89
     },
     "GODREJPROP": {
       "symbol": "GODREJPROP",
-      "price": 1859.2,
+      "price": 1855.4,
       "previousClose": 1878.7,
-      "open": 1859.2,
+      "open": 1855.4,
       "dayHigh": 1896,
-      "dayLow": 1857.3,
-      "change": -19.5,
-      "changePercent": -1.04
+      "dayLow": 1854.1,
+      "change": -23.3,
+      "changePercent": -1.24
     },
     "GRAPHITE": {
       "symbol": "GRAPHITE",
-      "price": 832.25,
+      "price": 834.4,
       "previousClose": 820,
-      "open": 832.25,
+      "open": 834.4,
       "dayHigh": 838.9,
       "dayLow": 817.3,
-      "change": 12.25,
-      "changePercent": 1.49
+      "change": 14.4,
+      "changePercent": 1.76
     },
     "GRASIM": {
       "symbol": "GRASIM",
-      "price": 3046.5,
+      "price": 3037.8,
       "previousClose": 3112,
-      "open": 3046.5,
+      "open": 3037.8,
       "dayHigh": 3129.2,
-      "dayLow": 3041.4,
-      "change": -65.5,
-      "changePercent": -2.1
+      "dayLow": 3037.8,
+      "change": -74.2,
+      "changePercent": -2.38
     },
     "GRAUWEIL": {
       "symbol": "GRAUWEIL",
-      "price": 77.22,
+      "price": 76.21,
       "previousClose": 78.4,
-      "open": 77.22,
+      "open": 76.21,
       "dayHigh": 78.99,
-      "dayLow": 77,
-      "change": -1.18,
-      "changePercent": -1.51
+      "dayLow": 75.91,
+      "change": -2.19,
+      "changePercent": -2.79
     },
     "GRSE": {
       "symbol": "GRSE",
-      "price": 2214,
+      "price": 2224.5,
       "previousClose": 2178.5,
-      "open": 2214,
+      "open": 2224.5,
       "dayHigh": 2251.8,
       "dayLow": 2185,
-      "change": 35.5,
-      "changePercent": 1.63
+      "change": 46,
+      "changePercent": 2.11
     },
     "HAL": {
       "symbol": "HAL",
-      "price": 5454.5,
+      "price": 5470,
       "previousClose": 5460,
-      "open": 5454.5,
+      "open": 5470,
       "dayHigh": 5508.5,
       "dayLow": 5422,
-      "change": -5.5,
-      "changePercent": -0.1
+      "change": 10,
+      "changePercent": 0.18
     },
     "HAVELLS": {
       "symbol": "HAVELLS",
-      "price": 1125.2,
+      "price": 1126,
       "previousClose": 1117,
-      "open": 1125.2,
+      "open": 1126,
       "dayHigh": 1149.6,
       "dayLow": 1116.2,
-      "change": 8.2,
-      "changePercent": 0.73
+      "change": 9,
+      "changePercent": 0.81
     },
     "HBLPOWER": {
       "symbol": "HBLPOWER",
-      "price": 741.95,
+      "price": 742.15,
       "previousClose": 737.3,
-      "open": 741.95,
+      "open": 742.15,
       "dayHigh": 747,
       "dayLow": 736,
-      "change": 4.65,
-      "changePercent": 0.63
+      "change": 4.85,
+      "changePercent": 0.66
     },
     "HCLTECH": {
       "symbol": "HCLTECH",
-      "price": 1376.9,
+      "price": 1378.5,
       "previousClose": 1395,
-      "open": 1376.9,
+      "open": 1378.5,
       "dayHigh": 1413.3,
       "dayLow": 1369.2,
-      "change": -18.1,
-      "changePercent": -1.3
+      "change": -16.5,
+      "changePercent": -1.18
     },
     "HDFCBANK": {
       "symbol": "HDFCBANK",
-      "price": 861.2,
+      "price": 862,
       "previousClose": 858.15,
-      "open": 861.2,
+      "open": 862,
       "dayHigh": 871.75,
       "dayLow": 855.9,
-      "change": 3.05,
-      "changePercent": 0.36
+      "change": 3.85,
+      "changePercent": 0.45
     },
     "HEROMOTOCO": {
       "symbol": "HEROMOTOCO",
-      "price": 5337,
+      "price": 5360,
       "previousClose": 5352,
-      "open": 5337,
+      "open": 5360,
       "dayHigh": 5422,
       "dayLow": 5308,
-      "change": -15,
-      "changePercent": -0.28
+      "change": 8,
+      "changePercent": 0.15
     },
     "HINDALCO": {
       "symbol": "HINDALCO",
-      "price": 916.05,
+      "price": 914.25,
       "previousClose": 921.4,
-      "open": 916.05,
+      "open": 914.25,
       "dayHigh": 925,
       "dayLow": 908.7,
-      "change": -5.35,
-      "changePercent": -0.58
+      "change": -7.15,
+      "changePercent": -0.78
     },
     "HINDUNILVR": {
       "symbol": "HINDUNILVR",
-      "price": 2158.9,
+      "price": 2167.4,
       "previousClose": 2150.3,
-      "open": 2158.9,
-      "dayHigh": 2161,
+      "open": 2167.4,
+      "dayHigh": 2167.4,
       "dayLow": 2121.5,
-      "change": 8.6,
-      "changePercent": 0.4
+      "change": 17.1,
+      "changePercent": 0.8
     },
     "ICICIBANK": {
       "symbol": "ICICIBANK",
-      "price": 1643.3,
+      "price": 1643,
       "previousClose": 1650,
-      "open": 1643.3,
+      "open": 1643,
       "dayHigh": 1668.8,
-      "dayLow": 1636.8,
-      "change": -6.7,
-      "changePercent": -0.41
+      "dayLow": 1634.9,
+      "change": -7,
+      "changePercent": -0.42
     },
     "IDFCFIRSTB": {
       "symbol": "IDFCFIRSTB",
-      "price": 85.64,
+      "price": 85.43,
       "previousClose": 87.59,
-      "open": 85.64,
+      "open": 85.43,
       "dayHigh": 87.84,
-      "dayLow": 85.11,
-      "change": -1.95,
-      "changePercent": -2.23
+      "dayLow": 84.91,
+      "change": -2.16,
+      "changePercent": -2.47
     },
     "INDIANB": {
       "symbol": "INDIANB",
-      "price": 907.15,
+      "price": 905.6,
       "previousClose": 921,
-      "open": 907.15,
+      "open": 905.6,
       "dayHigh": 929.4,
       "dayLow": 900,
-      "change": -13.85,
-      "changePercent": -1.5
+      "change": -15.4,
+      "changePercent": -1.67
     },
     "INDUSINDBK": {
       "symbol": "INDUSINDBK",
-      "price": 923.55,
+      "price": 926,
       "previousClose": 935,
-      "open": 923.55,
+      "open": 926,
       "dayHigh": 942.85,
       "dayLow": 916,
-      "change": -11.45,
-      "changePercent": -1.22
+      "change": -9,
+      "changePercent": -0.96
     },
     "INDUSTOWER": {
       "symbol": "INDUSTOWER",
-      "price": 375.15,
+      "price": 377.5,
       "previousClose": 378,
-      "open": 375.15,
+      "open": 377.5,
       "dayHigh": 381.3,
       "dayLow": 373.55,
-      "change": -2.85,
-      "changePercent": -0.75
+      "change": -0.5,
+      "changePercent": -0.13
     },
     "INFY": {
       "symbol": "INFY",
-      "price": 1153.9,
+      "price": 1151.8,
       "previousClose": 1156,
-      "open": 1153.9,
+      "open": 1151.8,
       "dayHigh": 1173,
       "dayLow": 1146.8,
-      "change": -2.1,
-      "changePercent": -0.18
+      "change": -4.2,
+      "changePercent": -0.36
     },
     "IRCTC": {
       "symbol": "IRCTC",
-      "price": 442.5,
+      "price": 442.7,
       "previousClose": 447.5,
-      "open": 442.5,
+      "open": 442.7,
       "dayHigh": 450.1,
       "dayLow": 441.8,
-      "change": -5,
-      "changePercent": -1.12
+      "change": -4.8,
+      "changePercent": -1.07
     },
     "IREDA": {
       "symbol": "IREDA",
-      "price": 121.81,
+      "price": 121.39,
       "previousClose": 123.34,
-      "open": 121.81,
+      "open": 121.39,
       "dayHigh": 124.5,
-      "dayLow": 121.2,
-      "change": -1.53,
-      "changePercent": -1.24
+      "dayLow": 120.84,
+      "change": -1.95,
+      "changePercent": -1.58
     },
     "ITC": {
       "symbol": "ITC",
-      "price": 300.35,
+      "price": 299,
       "previousClose": 303.5,
-      "open": 300.35,
+      "open": 299,
       "dayHigh": 304.75,
       "dayLow": 298.15,
-      "change": -3.15,
-      "changePercent": -1.04
+      "change": -4.5,
+      "changePercent": -1.48
     },
     "JINDALSTEL": {
       "symbol": "JINDALSTEL",
-      "price": 1118.9,
+      "price": 1124,
       "previousClose": 1134.3,
-      "open": 1118.9,
+      "open": 1124,
       "dayHigh": 1139.3,
       "dayLow": 1114.7,
-      "change": -15.4,
-      "changePercent": -1.36
+      "change": -10.3,
+      "changePercent": -0.91
     },
     "JKTYRE": {
       "symbol": "JKTYRE",
-      "price": 372.65,
+      "price": 374.9,
       "previousClose": 365.4,
-      "open": 372.65,
-      "dayHigh": 374.25,
+      "open": 374.9,
+      "dayHigh": 376.9,
       "dayLow": 365.4,
-      "change": 7.25,
-      "changePercent": 1.98
+      "change": 9.5,
+      "changePercent": 2.6
     },
     "JSWSTEEL": {
       "symbol": "JSWSTEEL",
-      "price": 1318.6,
+      "price": 1318.3,
       "previousClose": 1322.5,
-      "open": 1318.6,
+      "open": 1318.3,
       "dayHigh": 1331.1,
       "dayLow": 1302,
-      "change": -3.9,
-      "changePercent": -0.29
+      "change": -4.2,
+      "changePercent": -0.32
     },
     "KOTAKBANK": {
       "symbol": "KOTAKBANK",
-      "price": 515.7,
+      "price": 517.35,
       "previousClose": 519.35,
-      "open": 515.7,
+      "open": 517.35,
       "dayHigh": 521,
       "dayLow": 513,
-      "change": -3.65,
-      "changePercent": -0.7
+      "change": -2,
+      "changePercent": -0.39
     },
     "KPITTECH": {
       "symbol": "KPITTECH",
-      "price": 510.75,
+      "price": 510,
       "previousClose": 515.5,
-      "open": 510.75,
+      "open": 510,
       "dayHigh": 526.5,
       "dayLow": 508.25,
-      "change": -4.75,
-      "changePercent": -0.92
+      "change": -5.5,
+      "changePercent": -1.07
     },
     "LICHSGFIN": {
       "symbol": "LICHSGFIN",
-      "price": 590,
+      "price": 594.25,
       "previousClose": 601.9,
-      "open": 590,
+      "open": 594.25,
       "dayHigh": 606.55,
       "dayLow": 582.25,
-      "change": -11.9,
-      "changePercent": -1.98
+      "change": -7.65,
+      "changePercent": -1.27
     },
     "LT": {
       "symbol": "LT",
-      "price": 4131.3,
+      "price": 4130,
       "previousClose": 4110,
-      "open": 4131.3,
+      "open": 4130,
       "dayHigh": 4145.6,
       "dayLow": 4111.1,
-      "change": 21.3,
-      "changePercent": 0.52
+      "change": 20,
+      "changePercent": 0.49
     },
     "LUPIN": {
       "symbol": "LUPIN",
-      "price": 2101.3,
+      "price": 2115.8,
       "previousClose": 2136.6,
-      "open": 2101.3,
+      "open": 2115.8,
       "dayHigh": 2135.5,
       "dayLow": 2093,
-      "change": -35.3,
-      "changePercent": -1.65
+      "change": -20.8,
+      "changePercent": -0.97
     },
     "M&M": {
       "symbol": "M&M",
-      "price": 3401.1,
+      "price": 3391,
       "previousClose": 3428.2,
-      "open": 3401.1,
+      "open": 3391,
       "dayHigh": 3459,
       "dayLow": 3368,
-      "change": -27.1,
-      "changePercent": -0.79
+      "change": -37.2,
+      "changePercent": -1.09
     },
     "MANAPPURAM": {
       "symbol": "MANAPPURAM",
-      "price": 264.75,
+      "price": 265,
       "previousClose": 260.25,
-      "open": 264.75,
+      "open": 265,
       "dayHigh": 270.45,
       "dayLow": 261.7,
-      "change": 4.5,
-      "changePercent": 1.73
+      "change": 4.75,
+      "changePercent": 1.83
     },
     "MARUTI": {
       "symbol": "MARUTI",
-      "price": 13640,
+      "price": 13590,
       "previousClose": 13640,
-      "open": 13640,
+      "open": 13590,
       "dayHigh": 13706,
       "dayLow": 13455,
-      "change": 0,
-      "changePercent": 0
+      "change": -50,
+      "changePercent": -0.37
     },
     "MAXHEALTH": {
       "symbol": "MAXHEALTH",
-      "price": 1091.2,
+      "price": 1110,
       "previousClose": 1048,
-      "open": 1091.2,
-      "dayHigh": 1096,
+      "open": 1110,
+      "dayHigh": 1110,
       "dayLow": 1047,
-      "change": 43.2,
-      "changePercent": 4.12
+      "change": 62,
+      "changePercent": 5.92
     },
     "METROPOLIS": {
       "symbol": "METROPOLIS",
-      "price": 620.3,
+      "price": 625.7,
       "previousClose": 614.95,
-      "open": 620.3,
-      "dayHigh": 624.8,
+      "open": 625.7,
+      "dayHigh": 629.5,
       "dayLow": 612.8,
-      "change": 5.35,
-      "changePercent": 0.87
+      "change": 10.75,
+      "changePercent": 1.75
     },
     "MPHASIS": {
       "symbol": "MPHASIS",
-      "price": 2385.7,
+      "price": 2380,
       "previousClose": 2424.5,
-      "open": 2385.7,
+      "open": 2380,
       "dayHigh": 2457.7,
-      "dayLow": 2375,
-      "change": -38.8,
-      "changePercent": -1.6
+      "dayLow": 2358,
+      "change": -44.5,
+      "changePercent": -1.84
     },
     "MUTHOOTFIN": {
       "symbol": "MUTHOOTFIN",
-      "price": 2544.5,
+      "price": 2524.7,
       "previousClose": 2486.1,
-      "open": 2544.5,
+      "open": 2524.7,
       "dayHigh": 2579.3,
-      "dayLow": 2509,
-      "change": 58.4,
-      "changePercent": 2.35
+      "dayLow": 2505.1,
+      "change": 38.6,
+      "changePercent": 1.55
     },
     "NATCOPHARM": {
       "symbol": "NATCOPHARM",
-      "price": 810,
+      "price": 811.55,
       "previousClose": 804.75,
-      "open": 810,
+      "open": 811.55,
       "dayHigh": 814.9,
       "dayLow": 802.6,
-      "change": 5.25,
-      "changePercent": 0.65
+      "change": 6.8,
+      "changePercent": 0.84
     },
     "NATIONALUM": {
       "symbol": "NATIONALUM",
-      "price": 304.55,
+      "price": 302.75,
       "previousClose": 304.55,
-      "open": 304.55,
+      "open": 302.75,
       "dayHigh": 309.3,
-      "dayLow": 303.65,
-      "change": 0,
-      "changePercent": 0
+      "dayLow": 302.05,
+      "change": -1.8,
+      "changePercent": -0.59
     },
     "NESTLEIND": {
       "symbol": "NESTLEIND",
-      "price": 1285.3,
+      "price": 1290,
       "previousClose": 1286.6,
-      "open": 1285.3,
-      "dayHigh": 1291,
+      "open": 1290,
+      "dayHigh": 1291.5,
       "dayLow": 1276.5,
-      "change": -1.3,
-      "changePercent": -0.1
+      "change": 3.4,
+      "changePercent": 0.26
     },
     "NHPC": {
       "symbol": "NHPC",
-      "price": 78.95,
+      "price": 78.75,
       "previousClose": 78.15,
-      "open": 78.95,
+      "open": 78.75,
       "dayHigh": 80.28,
       "dayLow": 78.48,
-      "change": 0.8,
-      "changePercent": 1.02
+      "change": 0.6,
+      "changePercent": 0.77
     },
     "NTPC": {
       "symbol": "NTPC",
-      "price": 325.4,
+      "price": 326.3,
       "previousClose": 325,
-      "open": 325.4,
+      "open": 326.3,
       "dayHigh": 327.9,
       "dayLow": 323.1,
-      "change": 0.4,
-      "changePercent": 0.12
+      "change": 1.3,
+      "changePercent": 0.4
     },
     "OBEROIRLTY": {
       "symbol": "OBEROIRLTY",
-      "price": 1898.2,
+      "price": 1908,
       "previousClose": 1955.5,
-      "open": 1898.2,
+      "open": 1908,
       "dayHigh": 1970.1,
       "dayLow": 1898.2,
-      "change": -57.3,
-      "changePercent": -2.93
+      "change": -47.5,
+      "changePercent": -2.43
     },
     "ONGC": {
       "symbol": "ONGC",
-      "price": 222.8,
+      "price": 223.44,
       "previousClose": 221,
-      "open": 222.8,
-      "dayHigh": 222.95,
+      "open": 223.44,
+      "dayHigh": 223.44,
       "dayLow": 220.62,
-      "change": 1.8,
-      "changePercent": 0.81
+      "change": 2.44,
+      "changePercent": 1.1
     },
     "PAGEIND": {
       "symbol": "PAGEIND",
-      "price": 31715,
+      "price": 31800,
       "previousClose": 31775,
-      "open": 31715,
+      "open": 31800,
       "dayHigh": 31970,
       "dayLow": 31545,
-      "change": -60,
-      "changePercent": -0.19
+      "change": 25,
+      "changePercent": 0.08
     },
     "PERSISTENT": {
       "symbol": "PERSISTENT",
-      "price": 6172,
+      "price": 6148,
       "previousClose": 6183,
-      "open": 6172,
+      "open": 6148,
       "dayHigh": 6256.5,
-      "dayLow": 6145.5,
-      "change": -11,
-      "changePercent": -0.18
+      "dayLow": 6100.5,
+      "change": -35,
+      "changePercent": -0.57
     },
     "PFC": {
       "symbol": "PFC",
-      "price": 321.75,
+      "price": 322.5,
       "previousClose": 322,
-      "open": 321.75,
+      "open": 322.5,
       "dayHigh": 326.05,
       "dayLow": 320.4,
-      "change": -0.25,
-      "changePercent": -0.08
+      "change": 0.5,
+      "changePercent": 0.16
     },
     "PIDILITIND": {
       "symbol": "PIDILITIND",
-      "price": 1582,
+      "price": 1589.2,
       "previousClose": 1591.5,
-      "open": 1582,
-      "dayHigh": 1589.7,
+      "open": 1589.2,
+      "dayHigh": 1595,
       "dayLow": 1568.9,
-      "change": -9.5,
-      "changePercent": -0.6
+      "change": -2.3,
+      "changePercent": -0.14
     },
     "PNB": {
       "symbol": "PNB",
-      "price": 145.81,
+      "price": 145.7,
       "previousClose": 149.83,
-      "open": 145.81,
+      "open": 145.7,
       "dayHigh": 149.78,
-      "dayLow": 145.4,
-      "change": -4.02,
-      "changePercent": -2.68
+      "dayLow": 145.09,
+      "change": -4.13,
+      "changePercent": -2.76
     },
     "POLYCAB": {
       "symbol": "POLYCAB",
-      "price": 7486,
+      "price": 7513,
       "previousClose": 7545,
-      "open": 7486,
+      "open": 7513,
       "dayHigh": 7659,
-      "dayLow": 7460,
-      "change": -59,
-      "changePercent": -0.78
+      "dayLow": 7440,
+      "change": -32,
+      "changePercent": -0.42
     },
     "POWERGRID": {
       "symbol": "POWERGRID",
-      "price": 265.35,
+      "price": 265,
       "previousClose": 266,
-      "open": 265.35,
+      "open": 265,
       "dayHigh": 271.85,
-      "dayLow": 264.65,
-      "change": -0.65,
-      "changePercent": -0.24
+      "dayLow": 264.6,
+      "change": -1,
+      "changePercent": -0.38
     },
     "PRESTIGE": {
       "symbol": "PRESTIGE",
-      "price": 1776.1,
+      "price": 1775,
       "previousClose": 1790,
-      "open": 1776.1,
+      "open": 1775,
       "dayHigh": 1801,
       "dayLow": 1770.5,
-      "change": -13.9,
-      "changePercent": -0.78
+      "change": -15,
+      "changePercent": -0.84
     },
     "RECLTD": {
       "symbol": "RECLTD",
-      "price": 294.9,
+      "price": 295.8,
       "previousClose": 295,
-      "open": 294.9,
+      "open": 295.8,
       "dayHigh": 298.1,
       "dayLow": 293.6,
-      "change": -0.1,
-      "changePercent": -0.03
+      "change": 0.8,
+      "changePercent": 0.27
     },
     "RELIANCE": {
       "symbol": "RELIANCE",
-      "price": 1339,
+      "price": 1335.7,
       "previousClose": 1349.1,
-      "open": 1339,
+      "open": 1335.7,
       "dayHigh": 1360.4,
       "dayLow": 1330.5,
-      "change": -10.1,
-      "changePercent": -0.75
+      "change": -13.4,
+      "changePercent": -0.99
     },
     "SAMMAANCAP": {
       "symbol": "SAMMAANCAP",
-      "price": 119.27,
+      "price": 119.22,
       "previousClose": 116.85,
-      "open": 119.27,
+      "open": 119.22,
       "dayHigh": 120.6,
       "dayLow": 116.99,
-      "change": 2.42,
-      "changePercent": 2.07
+      "change": 2.37,
+      "changePercent": 2.03
     },
     "SBICARD": {
       "symbol": "SBICARD",
-      "price": 561.45,
+      "price": 562,
       "previousClose": 578.25,
-      "open": 561.45,
+      "open": 562,
       "dayHigh": 584.25,
       "dayLow": 555.7,
-      "change": -16.8,
-      "changePercent": -2.91
+      "change": -16.25,
+      "changePercent": -2.81
     },
     "SBILIFE": {
       "symbol": "SBILIFE",
-      "price": 1831.2,
+      "price": 1841.2,
       "previousClose": 1842.4,
-      "open": 1831.2,
+      "open": 1841.2,
       "dayHigh": 1857.9,
       "dayLow": 1823.1,
-      "change": -11.2,
-      "changePercent": -0.61
+      "change": -1.2,
+      "changePercent": -0.07
     },
     "SBIN": {
       "symbol": "SBIN",
-      "price": 1119,
+      "price": 1116,
       "previousClose": 1133.5,
-      "open": 1119,
+      "open": 1116,
       "dayHigh": 1137.2,
       "dayLow": 1113,
-      "change": -14.5,
-      "changePercent": -1.28
+      "change": -17.5,
+      "changePercent": -1.54
     },
     "SHRIRAMFIN": {
       "symbol": "SHRIRAMFIN",
-      "price": 912.35,
+      "price": 916.35,
       "previousClose": 920.9,
-      "open": 912.35,
+      "open": 916.35,
       "dayHigh": 927,
-      "dayLow": 908.9,
-      "change": -8.55,
-      "changePercent": -0.93
+      "dayLow": 908.65,
+      "change": -4.55,
+      "changePercent": -0.49
     },
     "SUNPHARMA": {
       "symbol": "SUNPHARMA",
-      "price": 1895.1,
+      "price": 1900.5,
       "previousClose": 1895.5,
-      "open": 1895.1,
+      "open": 1900.5,
       "dayHigh": 1905.4,
       "dayLow": 1885.6,
-      "change": -0.4,
-      "changePercent": -0.02
+      "change": 5,
+      "changePercent": 0.26
     },
     "SUZLON": {
       "symbol": "SUZLON",
-      "price": 35.2,
+      "price": 35.66,
       "previousClose": 35.63,
-      "open": 35.2,
+      "open": 35.66,
       "dayHigh": 36.07,
       "dayLow": 34.9,
-      "change": -0.43,
-      "changePercent": -1.21
+      "change": 0.03,
+      "changePercent": 0.08
     },
     "TATACHEM": {
       "symbol": "TATACHEM",
-      "price": 657.95,
+      "price": 656.65,
       "previousClose": 674.8,
-      "open": 657.95,
+      "open": 656.65,
       "dayHigh": 677,
       "dayLow": 653.95,
-      "change": -16.85,
-      "changePercent": -2.5
+      "change": -18.15,
+      "changePercent": -2.69
     },
     "TATACOMM": {
       "symbol": "TATACOMM",
-      "price": 1753,
+      "price": 1745.2,
       "previousClose": 1721.5,
-      "open": 1753,
+      "open": 1745.2,
       "dayHigh": 1774.8,
       "dayLow": 1711.9,
-      "change": 31.5,
-      "changePercent": 1.83
+      "change": 23.7,
+      "changePercent": 1.38
     },
     "TATAELXSI": {
       "symbol": "TATAELXSI",
-      "price": 3759.9,
+      "price": 3744,
       "previousClose": 3835,
-      "open": 3759.9,
+      "open": 3744,
       "dayHigh": 3892.4,
-      "dayLow": 3746,
-      "change": -75.1,
-      "changePercent": -1.96
+      "dayLow": 3740,
+      "change": -91,
+      "changePercent": -2.37
     },
     "TATAPOWER": {
       "symbol": "TATAPOWER",
-      "price": 326.3,
+      "price": 327,
       "previousClose": 326.6,
-      "open": 326.3,
+      "open": 327,
       "dayHigh": 330.95,
       "dayLow": 325.1,
-      "change": -0.3,
-      "changePercent": -0.09
+      "change": 0.4,
+      "changePercent": 0.12
     },
     "TATASTEEL": {
       "symbol": "TATASTEEL",
-      "price": 160.71,
+      "price": 161,
       "previousClose": 161.4,
-      "open": 160.71,
+      "open": 161,
       "dayHigh": 163.1,
       "dayLow": 160.12,
-      "change": -0.69,
-      "changePercent": -0.43
+      "change": -0.4,
+      "changePercent": -0.25
     },
     "TCS": {
       "symbol": "TCS",
-      "price": 2508.7,
+      "price": 2500,
       "previousClose": 2522.3,
-      "open": 2508.7,
+      "open": 2500,
       "dayHigh": 2553.7,
       "dayLow": 2486,
-      "change": -13.6,
-      "changePercent": -0.54
+      "change": -22.3,
+      "changePercent": -0.88
     },
     "TECHM": {
       "symbol": "TECHM",
-      "price": 897.1,
+      "price": 896,
       "previousClose": 906.5,
-      "open": 897.1,
+      "open": 896,
       "dayHigh": 914.3,
       "dayLow": 886.5,
-      "change": -9.4,
-      "changePercent": -1.04
+      "change": -10.5,
+      "changePercent": -1.16
     },
     "TITAN": {
       "symbol": "TITAN",
-      "price": 4582.5,
+      "price": 4612.4,
       "previousClose": 4600.7,
-      "open": 4582.5,
-      "dayHigh": 4624,
+      "open": 4612.4,
+      "dayHigh": 4650.8,
       "dayLow": 4538,
-      "change": -18.2,
-      "changePercent": -0.4
+      "change": 11.7,
+      "changePercent": 0.25
     },
     "TMCV": {
       "symbol": "TMCV",
-      "price": 412.6,
+      "price": 412.95,
       "previousClose": 420.25,
-      "open": 412.6,
+      "open": 412.95,
       "dayHigh": 426.95,
-      "dayLow": 412.6,
-      "change": -7.65,
-      "changePercent": -1.82
+      "dayLow": 410.55,
+      "change": -7.3,
+      "changePercent": -1.74
     },
     "TMPV": {
       "symbol": "TMPV",
-      "price": 259.15,
+      "price": 260.1,
       "previousClose": 262.85,
-      "open": 259.15,
+      "open": 260.1,
       "dayHigh": 265.85,
       "dayLow": 257.1,
-      "change": -3.7,
-      "changePercent": -1.41
+      "change": -2.75,
+      "changePercent": -1.05
     },
     "TRENT": {
       "symbol": "TRENT",
-      "price": 3414.6,
+      "price": 3445,
       "previousClose": 3450,
-      "open": 3414.6,
+      "open": 3445,
       "dayHigh": 3463.2,
       "dayLow": 3372,
-      "change": -35.4,
-      "changePercent": -1.03
+      "change": -5,
+      "changePercent": -0.14
     },
     "UJJIVANSFB": {
       "symbol": "UJJIVANSFB",
-      "price": 54.72,
+      "price": 54.62,
       "previousClose": 57.19,
-      "open": 54.72,
+      "open": 54.62,
       "dayHigh": 57.63,
-      "dayLow": 54.54,
-      "change": -2.47,
-      "changePercent": -4.32
+      "dayLow": 54.49,
+      "change": -2.57,
+      "changePercent": -4.49
     },
     "ULTRACEMCO": {
       "symbol": "ULTRACEMCO",
-      "price": 12180,
+      "price": 12223,
       "previousClose": 12400,
-      "open": 12180,
+      "open": 12223,
       "dayHigh": 12398,
       "dayLow": 12075,
-      "change": -220,
-      "changePercent": -1.77
+      "change": -177,
+      "changePercent": -1.43
     },
     "UNITECH": {
       "symbol": "UNITECH",
-      "price": 4.66,
+      "price": 4.47,
       "previousClose": 4.55,
-      "open": 4.66,
+      "open": 4.47,
       "dayHigh": 4.7,
       "dayLow": 4.39,
-      "change": 0.11,
-      "changePercent": 2.42
+      "change": -0.08,
+      "changePercent": -1.76
     },
     "VEDL": {
       "symbol": "VEDL",
-      "price": 241.14,
+      "price": 239.25,
       "previousClose": 238.9,
-      "open": 241.14,
+      "open": 239.25,
       "dayHigh": 244.5,
-      "dayLow": 239.05,
-      "change": 2.24,
-      "changePercent": 0.94
+      "dayLow": 239,
+      "change": 0.35,
+      "changePercent": 0.15
     },
     "VOLTAS": {
       "symbol": "VOLTAS",
-      "price": 1211.5,
+      "price": 1214.3,
       "previousClose": 1187.4,
-      "open": 1211.5,
+      "open": 1214.3,
       "dayHigh": 1243,
       "dayLow": 1202.2,
-      "change": 24.1,
-      "changePercent": 2.03
+      "change": 26.9,
+      "changePercent": 2.27
     },
     "WHIRLPOOL": {
       "symbol": "WHIRLPOOL",
-      "price": 806.55,
+      "price": 807.9,
       "previousClose": 807.1,
-      "open": 806.55,
+      "open": 807.9,
       "dayHigh": 823.9,
       "dayLow": 805,
-      "change": -0.55,
-      "changePercent": -0.07
+      "change": 0.8,
+      "changePercent": 0.1
     },
     "WIPRO": {
       "symbol": "WIPRO",
-      "price": 190.51,
+      "price": 190.55,
       "previousClose": 193.02,
-      "open": 190.51,
+      "open": 190.55,
       "dayHigh": 194.97,
       "dayLow": 189.9,
-      "change": -2.51,
-      "changePercent": -1.3
+      "change": -2.47,
+      "changePercent": -1.28
     },
     "ZOMATO": {
       "symbol": "ZOMATO",
-      "price": 373,
+      "price": 375.95,
       "previousClose": 373.6,
-      "open": 373,
+      "open": 375.95,
       "dayHigh": 378.3,
       "dayLow": 370.1,
-      "change": -0.6,
-      "changePercent": -0.16
+      "change": 2.35,
+      "changePercent": 0.63
     },
     "ZYDUSLIFE": {
       "symbol": "ZYDUSLIFE",
-      "price": 1189.6,
+      "price": 1205.8,
       "previousClose": 1199,
-      "open": 1189.6,
-      "dayHigh": 1203.5,
+      "open": 1205.8,
+      "dayHigh": 1205.8,
       "dayLow": 1185.1,
-      "change": -9.4,
-      "changePercent": -0.78
+      "change": 6.8,
+      "changePercent": 0.57
     },
     "^BSESN": {
       "symbol": "^BSESN",
-      "price": 83306.99,
+      "price": 83367.37,
       "previousClose": 84483.1,
-      "open": 83306.99,
+      "open": 83367.37,
       "dayHigh": 84176.95,
       "dayLow": 83001.21,
-      "change": -1176.11,
-      "changePercent": -1.39
+      "change": -1115.73,
+      "changePercent": -1.32
     },
     "^NSEI": {
       "symbol": "^NSEI",
-      "price": 25615.3,
+      "price": 25648.5,
       "previousClose": 25893.2,
-      "open": 25615.3,
+      "open": 25648.5,
       "dayHigh": 25820,
       "dayLow": 25480.75,
-      "change": -277.9,
-      "changePercent": -1.07
+      "change": -244.7,
+      "changePercent": -0.95
     }
   },
-  "fetchedAt": "2026-12-03T08:13:52.923Z",
-  "marketStatus": "open",
+  "fetchedAt": "2026-12-03T12:03:03.135Z",
+  "marketStatus": "closed",
   "stats": {
     "total": 132,
     "success": 129,
