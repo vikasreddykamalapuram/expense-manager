@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/vendor-pdf-aSOir72y.js","assets/vendor-preload-DSsRDVUh.js"])))=>i.map(i=>d[i]);
+import{_ as e}from"./vendor-preload-DSsRDVUh.js";let o=null;function l(){return o||(o=(async()=>{const[t,i]=await Promise.all([e(()=>import("./vendor-pdf-aSOir72y.js").then(r=>r.p),__vite__mapDeps([0,1])),e(()=>import("./vendor-pdf-aSOir72y.js").then(r=>r.a),__vite__mapDeps([0,1]))]);return t.GlobalWorkerOptions.workerSrc=i.default,t})()),o}export{l};
