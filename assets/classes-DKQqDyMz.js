@@ -1,0 +1,1 @@
+const r="rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm text-ink focus:border-primary-500 focus:outline-none focus:ring-2 focus:ring-primary-500/20 dark:border-gray-600 dark:bg-gray-900",o="px-2.5 first:pl-4 last:pr-4 sm:px-4";export{o as C,r as F};
