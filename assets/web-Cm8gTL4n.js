@@ -1,1 +1,0 @@
-import{bX as n}from"./index-CQqbFHIk.js";import"./vendor-react-CfGDP1yC.js";import"./vendor-preload-DSsRDVUh.js";import"./vendor-dexie-DIRFCzgo.js";class p extends n{async show(e){}async hide(e){}}export{p as SplashScreenWeb};
