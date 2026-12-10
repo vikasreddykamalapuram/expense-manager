@@ -2,8 +2,8 @@
   "name": "MoneyIQ — Personal Finance Manager",
   "short_name": "MoneyIQ",
   "description": "Track expenses, income, budgets and financial goals with smart analytics",
-  "start_url": "/expense-manager/",
-  "scope": "/expense-manager/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#f8fafc",
@@ -26,28 +26,28 @@
       "name": "Add expense",
       "short_name": "Expense",
       "description": "Record money going out",
-      "url": "/expense-manager/add?type=expense",
+      "url": "./add?type=expense",
       "icons": [{ "src": "icons/icon-96x96.png", "sizes": "96x96" }]
     },
     {
       "name": "Add income",
       "short_name": "Income",
       "description": "Record money coming in",
-      "url": "/expense-manager/add?type=income",
+      "url": "./add?type=income",
       "icons": [{ "src": "icons/icon-96x96.png", "sizes": "96x96" }]
     },
     {
       "name": "Analytics",
       "short_name": "Analytics",
       "description": "Where the money went",
-      "url": "/expense-manager/analytics",
+      "url": "./analytics",
       "icons": [{ "src": "icons/icon-96x96.png", "sizes": "96x96" }]
     },
     {
       "name": "Budgets",
       "short_name": "Budgets",
       "description": "What is left to spend",
-      "url": "/expense-manager/budgets",
+      "url": "./budgets",
       "icons": [{ "src": "icons/icon-96x96.png", "sizes": "96x96" }]
     }
   ]
