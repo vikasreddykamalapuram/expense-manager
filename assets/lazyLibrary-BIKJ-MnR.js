@@ -1,0 +1,1 @@
+class a extends Error{constructor(t,r){super(`The ${t} isn't on this device yet. Connect to the internet and try again; after that it works offline.`),this.name="LibraryUnavailableError",r!==void 0&&(this.cause=r)}}function i(n,t){let r=null;return()=>(r||(r=n().catch(e=>{throw r=null,new a(t,e)})),r)}export{a as L,i as l};

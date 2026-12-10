@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/vendor-pdf-aSOir72y.js","assets/vendor-preload-DSsRDVUh.js"])))=>i.map(i=>d[i]);
+import{_ as e}from"./vendor-preload-DSsRDVUh.js";import{l as a}from"./lazyLibrary-BIKJ-MnR.js";const l=a(async()=>{const[o,t]=await Promise.all([e(()=>import("./vendor-pdf-aSOir72y.js").then(r=>r.p),__vite__mapDeps([0,1])),e(()=>import("./vendor-pdf-aSOir72y.js").then(r=>r.a),__vite__mapDeps([0,1]))]);return o.GlobalWorkerOptions.workerSrc=t.default,o},"PDF reader");export{l};
