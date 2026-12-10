@@ -1,1 +1,0 @@
-import{c4 as e}from"./index-CX99SsT7.js";import"./vendor-react-CfGDP1yC.js";import"./vendor-preload-DSsRDVUh.js";import"./vendor-dexie-DIRFCzgo.js";class r extends e{async enable(){throw this.unimplemented("Not implemented on web.")}async disable(){throw this.unimplemented("Not implemented on web.")}}export{r as PrivacyScreenWeb};
