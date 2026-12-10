@@ -1,0 +1,1 @@
+import{j as s}from"./vendor-react-CfGDP1yC.js";import{m as t}from"./index-DLby_GCd.js";function n({children:r,className:e}){return s.jsx("span",{className:t("inline-block shrink-0 rounded border border-line px-1.5 py-px text-[11px] text-gray-600 dark:text-gray-300",e),children:r})}export{n as T};

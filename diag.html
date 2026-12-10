@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex" />
+<title>MoneyIQ diagnostics</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 15px/1.5 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; margin: 0; padding: 16px; background: #f6f5f2; color: #151514; }
+  @media (prefers-color-scheme: dark) { body { background: #0e0e0d; color: #ecebe5; } .card { background: #1d1d1b !important; border-color: #2f2e2b !important; } td { border-color: #2f2e2b !important; } }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  h2 { font-size: 15px; margin: 0 0 8px; }
+  p { margin: 0 0 8px; }
+  .muted { opacity: .7; font-size: 13px; }
+  .card { background: #fff; border: 1px solid #e0ddd6; border-radius: 6px; padding: 14px; margin: 12px 0; }
+  label { display: flex; gap: 10px; align-items: flex-start; padding: 6px 0; }
+  input[type=checkbox] { width: 20px; height: 20px; margin-top: 2px; flex: none; }
+  button { font: inherit; padding: 10px 14px; border-radius: 4px; border: 1px solid #c9c6be; background: transparent; color: inherit; margin: 4px 8px 4px 0; }
+  button.primary { background: #b45309; border-color: #b45309; color: #fff; font-weight: 600; }
+  table { width: 100%; border-collapse: collapse; font: 13px/1.4 ui-monospace, Menlo, Consolas, monospace; }
+  td { border-top: 1px solid #ecebe5; padding: 4px 6px 4px 0; vertical-align: top; }
+  td.t { white-space: nowrap; width: 1%; text-align: right; padding-right: 10px; }
+  tr.last td { font-weight: 700; }
+  .warn { color: #b45309; }
+  pre { white-space: pre-wrap; word-break: break-word; font: 12px/1.4 ui-monospace, Menlo, Consolas, monospace; margin: 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>MoneyIQ diagnostics</h1>
+  <p class="muted">For finding why the app crashes in a particular browser. It records which loading step the app reached, never your data. Nothing here is sent anywhere.</p>
+
+  <section class="card">
+    <h2>Last run</h2>
+    <div id="summary"></div>
+    <table id="trail"></table>
+  </section>
+
+  <section class="card">
+    <h2>Next run: switch a suspect off</h2>
+    <label><input type="checkbox" name="off" value="fonts" /> <span><b>Custom fonts</b> (IBM Plex) &mdash; use the system font instead</span></label>
+    <label><input type="checkbox" name="off" value="blur" /> <span><b>Blur effects</b> (blurred backgrounds behind dialogs and buttons)</span></label>
+    <label><input type="checkbox" name="off" value="motion" /> <span><b>Animations</b> and transitions</span></label>
+    <label><input type="checkbox" name="off" value="sw" /> <span><b>Offline cache</b> (service worker) &mdash; also removes the one already installed in this browser</span></label>
+    <label><input type="checkbox" name="off" value="google" /> <span><b>Google sign-in</b> &mdash; the Google script and button are not loaded</span></label>
+    <label><input type="checkbox" id="fresh" /> <span><b>Start as a first-time visitor</b> &mdash; clears MoneyIQ's data <i>in this browser on this site</i> first</span></label>
+    <p>
+      <button class="primary" id="run">Run the app</button>
+      <button id="copy">Copy report</button>
+      <button id="stop">Turn diagnostics off</button>
+    </p>
+    <p class="muted" id="msg"></p>
+  </section>
+
+  <section class="card">
+    <h2>This browser</h2>
+    <pre id="env"></pre>
+  </section>
+</main>
+<script>
+(function () {
+  var OPTS = 'moneyiq_diag_opts', TRAIL = 'moneyiq_diag_trail', LAST = 'moneyiq_diag_last_opts';
+  var $ = function (id) { return document.getElementById(id); };
+  function read(key, fallback) { try { return JSON.parse(localStorage.getItem(key) || 'null') || fallback; } catch (e) { return fallback; } }
+
+  var trail = read(TRAIL, []);
+  var lastOpts = read(LAST, null);
+
+  // Last run
+  if (!trail.length) {
+    $('summary').innerHTML = '<p class="muted">No run recorded yet. Tick nothing for the first run, press <b>Run the app</b>, and come back here (open this page again) after it crashes or loads.</p>';
+  } else {
+    var last = trail[trail.length - 1];
+    var reachedFrame = trail.some(function (e) { return e.step === 'first frame'; });
+    var errors = trail.filter(function (e) { return /error|rejection|failed/.test(e.step); }).length;
+    $('summary').innerHTML =
+      '<p>Switched off: <b>' + (lastOpts && lastOpts.off && lastOpts.off.length ? lastOpts.off.join(', ') : 'nothing') + '</b>' +
+      (lastOpts && lastOpts.fresh ? ' &middot; started as a first-time visitor' : '') + '</p>' +
+      '<p>Last step: <b>' + esc(last.step) + '</b>' + (last.detail ? ' (' + esc(last.detail) + ')' : '') + ' at ' + last.t + ' ms. ' +
+      (reachedFrame ? 'The app drew its first screen.' : '<span class="warn">The app never drew its first screen.</span>') +
+      (errors ? ' <span class="warn">' + errors + ' error(s) recorded.</span>' : '') + '</p>';
+    $('trail').innerHTML = trail.map(function (e, i) {
+      return '<tr' + (i === trail.length - 1 ? ' class="last"' : '') + '><td class="t">' + e.t + ' ms</td><td>' + esc(e.step) + (e.detail ? ' &mdash; ' + esc(e.detail) : '') + '</td></tr>';
+    }).join('');
+  }
+
+  // Environment
+  var env = {
+    userAgent: navigator.userAgent,
+    screen: screen.width + 'x' + screen.height + ' @' + (window.devicePixelRatio || 1) + 'x',
+    viewport: innerWidth + 'x' + innerHeight,
+    deviceMemoryGB: navigator.deviceMemory || 'n/a',
+    cpuCores: navigator.hardwareConcurrency || 'n/a',
+    darkScheme: matchMedia('(prefers-color-scheme: dark)').matches,
+    serviceWorkerControlled: !!(navigator.serviceWorker && navigator.serviceWorker.controller),
+    page: location.href
+  };
+  $('env').textContent = Object.keys(env).map(function (k) { return k + ': ' + env[k]; }).join('\n');
+
+  // Pre-tick last run's switches
+  if (lastOpts && lastOpts.off) {
+    Array.prototype.forEach.call(document.querySelectorAll('input[name=off]'), function (c) { c.checked = lastOpts.off.indexOf(c.value) >= 0; });
+  }
+
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+
+  function clearOfflineCache() {
+    var jobs = [];
+    if (navigator.serviceWorker && navigator.serviceWorker.getRegistrations) {
+      jobs.push(navigator.serviceWorker.getRegistrations().then(function (rs) { return Promise.all(rs.map(function (r) { return r.unregister(); })); }));
+    }
+    if (window.caches) {
+      jobs.push(caches.keys().then(function (ks) { return Promise.all(ks.map(function (k) { return caches.delete(k); })); }));
+    }
+    return Promise.all(jobs);
+  }
+
+  function clearSiteData() {
+    var keep = {};
+    [OPTS, TRAIL, LAST].forEach(function (k) { keep[k] = localStorage.getItem(k); });
+    localStorage.clear();
+    sessionStorage.clear();
+    Object.keys(keep).forEach(function (k) { if (keep[k] !== null) localStorage.setItem(k, keep[k]); });
+    return new Promise(function (resolve) {
+      try {
+        var req = indexedDB.deleteDatabase('MoneyIQDatabase');
+        req.onsuccess = req.onerror = req.onblocked = function () { resolve(); };
+      } catch (e) { resolve(); }
+    });
+  }
+
+  $('run').onclick = function () {
+    var off = Array.prototype.filter.call(document.querySelectorAll('input[name=off]'), function (c) { return c.checked; }).map(function (c) { return c.value; });
+    var fresh = $('fresh').checked;
+    if (fresh && !confirm('This clears MoneyIQ\'s data stored in this browser for this site (not on other devices or browsers). Continue?')) return;
+    $('msg').textContent = 'Starting...';
+    var prep = Promise.resolve();
+    if (off.indexOf('sw') >= 0 || fresh) prep = prep.then(clearOfflineCache);
+    if (fresh) prep = prep.then(clearSiteData);
+    prep.then(function () {
+      localStorage.setItem(OPTS, JSON.stringify({ active: true, off: off }));
+      localStorage.setItem(LAST, JSON.stringify({ off: off, fresh: fresh, at: new Date().toISOString() }));
+      localStorage.setItem(TRAIL, '[]');
+      location.href = './';
+    });
+  };
+
+  $('copy').onclick = function () {
+    var text = 'MoneyIQ diagnostics\n' + $('env').textContent + '\n\nSwitched off: ' + (lastOpts && lastOpts.off && lastOpts.off.length ? lastOpts.off.join(', ') : 'nothing') +
+      (lastOpts && lastOpts.fresh ? ' (first-time visitor)' : '') + '\n' +
+      trail.map(function (e) { return e.t + ' ms  ' + e.step + (e.detail ? ' - ' + e.detail : ''); }).join('\n');
+    (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject())
+      .then(function () { $('msg').textContent = 'Report copied. Paste it into the chat.'; })
+      .catch(function () { $('msg').textContent = 'Could not copy automatically: take a screenshot of this page instead.'; });
+  };
+
+  $('stop').onclick = function () {
+    localStorage.removeItem(OPTS);
+    $('msg').textContent = 'Diagnostics are off. The app runs normally again; the last report stays on this page.';
+  };
+})();
+</script>
+</body>
+</html>
