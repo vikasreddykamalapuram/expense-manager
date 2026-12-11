@@ -1,1 +1,0 @@
-import{j as r}from"./vendor-react-CfGDP1yC.js";import{n as p,b2 as c,b3 as i}from"./index-Aq_fcOyn.js";function f({value:t,format:n,kind:s="plain",as:o="span",className:e}){const a=n(Math.abs(t)),m=s==="income"?`+${a}`:s==="expense"?`−${a}`:s==="pl"?i(t,a):s==="plain"&&t<0?`−${a}`:a;return r.jsx(o,{className:p("figure",c(s,t),e),children:m})}export{f as A};
