@@ -1,0 +1,1 @@
+import{r as o}from"./vendor-react-CfGDP1yC.js";import{bx as n}from"./index-Dstt1b0Y.js";function f(t){const e=o.useRef(t);e.current=t,o.useEffect(()=>{const r=n(()=>{e.current()});return()=>{r()}},[])}export{f as u};
