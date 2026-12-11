@@ -1,1 +1,0 @@
-import{b$ as e}from"./index-BAvXoQ7t.js";import"./vendor-react-CfGDP1yC.js";import"./vendor-preload-DSsRDVUh.js";import"./vendor-dexie-DIRFCzgo.js";class s extends e{constructor(){super()}async checkSendIntentReceived(){return{title:""}}finish(){}}export{s as SendIntentWeb};
