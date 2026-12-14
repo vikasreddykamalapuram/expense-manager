@@ -1552,13 +1552,13 @@
     },
     "^BSESN": {
       "symbol": "^BSESN",
-      "price": 84602.55,
+      "price": 84350.42,
       "previousClose": 84605.19,
-      "open": 84602.55,
+      "open": 84350.42,
       "dayHigh": 84980.45,
       "dayLow": 84098.32,
-      "change": -2.64,
-      "changePercent": 0
+      "change": -254.77,
+      "changePercent": -0.3
     },
     "^NSEI": {
       "symbol": "^NSEI",
@@ -1566,12 +1566,12 @@
       "previousClose": 25921.8,
       "open": 25931.5,
       "dayHigh": 26046.4,
-      "dayLow": 25798.1,
+      "dayLow": 25798.35,
       "change": 9.7,
       "changePercent": 0.04
     }
   },
-  "fetchedAt": "2026-12-14T11:06:41.527Z",
+  "fetchedAt": "2026-12-14T20:02:45.475Z",
   "marketStatus": "closed",
   "stats": {
     "total": 157,
